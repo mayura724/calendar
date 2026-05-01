@@ -1,0 +1,104 @@
+@font-face {
+  font-family: "Pixeboy";
+  src: url("my-electron-app/assets/fonts/pixeboy/Pixeboy.ttf") format("truetype");
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+   user-select: none;
+  -webkit-app-region: drag;
+  background-image: url("assets/outer-frame-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+
+   background-image: url("assets/outer-frame-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  opacity: 0.8;
+}
+
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+.title{
+  display: flex;
+  padding: 0.25rem 0.625rem;
+  justify-content: center;
+  align-items: center;
+  gap: 0.625rem;
+
+  border-radius: 6.25rem;
+  border: 1px solid #c079ff;
+  background: rgba(210,164, 255, 0.40);
+
+  color: var(--white, #FFF);
+  /**title**/
+  font-family: 'Pixelify Sans' , sans-serif;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+#calendar {
+   width: 260px;      /* adjust this */
+  max-width: 90%;    /* keeps it responsive */
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;      
+  height: 100%;
+  text-align: center;
+  background-image: url("assets/inner-frame-bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#day {
+  color: #FFF;
+  text-align: center;
+  -webkit-text-stroke-width: 1.5px;
+  -webkit-text-stroke-color:var(--mid-purple, #B58CD9);
+  font-family: "Pixeboy", sans-serif;
+  font-size: 7.5rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: 0.45rem;
+}
+
+#month {
+  color: #FFF;
+  text-align: center;
+  -webkit-text-stroke-width: 1.5px;
+  -webkit-text-stroke-color:var(--mid-purple, #B58CD9);
+  font-family: "Pixeboy", sans-serif;
+  font-size: 1.5rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.25rem;
+  letter-spacing: 0.3rem;
+  margin-top: 10px;
+  width: 8.125rem;
+}
